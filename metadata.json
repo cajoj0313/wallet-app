@@ -1,0 +1,5 @@
+{
+  "name": "Pocket Ledger",
+  "description": "A simple and elegant personal finance tracker to manage income and expenses.",
+  "requestFramePermissions": []
+}
