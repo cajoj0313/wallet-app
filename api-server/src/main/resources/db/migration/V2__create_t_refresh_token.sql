@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS t_refresh_token (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  user_id BIGINT NOT NULL,
+  refresh_token VARCHAR(255) NOT NULL,
+  expired_at DATETIME NOT NULL,
+  status TINYINT NOT NULL DEFAULT 1,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  UNIQUE KEY uk_refresh_token (refresh_token),
+  KEY idx_user_id (user_id)
+);

@@ -1,0 +1,23 @@
+.DS_Store
+
+# Root docs are intentionally excluded for the first source-only push
+/*.md
+
+# Backend
+/api-server/target/
+
+# Web frontend
+/frontend/node_modules/
+/frontend/dist/
+
+# React Native
+/mobile-app/node_modules/
+/mobile-app/ios/Pods/
+/mobile-app/ios/build/
+/mobile-app/android/build/
+/mobile-app/.bundle/
+/mobile-app/vendor/
+/mobile-app/.rn-shell-tmp/
+
+# Generic logs
+*.log

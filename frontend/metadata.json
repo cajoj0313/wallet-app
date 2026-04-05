@@ -1,0 +1,5 @@
+{
+  "name": "口袋账本",
+  "description": "一个简洁优雅的个人财务追踪器，帮助您管理收入、支出和预算。集成 AI 智能小票识别和财务目标可视化功能。",
+  "requestFramePermissions": ["camera"]
+}
